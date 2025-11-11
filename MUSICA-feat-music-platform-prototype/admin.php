@@ -1,5 +1,8 @@
 <?php
 require_once 'includes/header.php';
+?>
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>css/admin.css">
+<?php
 
 // Verificar si el usuario es administrador
 if (!isset($_SESSION['user_id']) || $_SESSION['tipo_usuario'] !== 'admin') {
