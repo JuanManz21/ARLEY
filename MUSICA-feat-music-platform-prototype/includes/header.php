@@ -24,6 +24,9 @@ define('BASE_URL', $base_path);
             <?php if (isset($_SESSION['user_id'])): ?>
                 <?php if ($_SESSION['tipo_usuario'] === 'admin'): ?>
                     <a href="<?php echo BASE_URL; ?>admin.php">Admin</a>
+                <?php elseif ($_SESSION['tipo_usuario'] === 'artista'): ?>
+                    <a href="<?php echo BASE_URL; ?>create_album.php">Crear Álbum</a>
+                    <a href="<?php echo BASE_URL; ?>upload_song.php">Subir Canción</a>
                 <?php endif; ?>
                 <a href="<?php echo BASE_URL; ?>logout.php">Cerrar Sesión</a>
             <?php else: ?>
